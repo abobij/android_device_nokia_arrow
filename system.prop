@@ -1,0 +1,11 @@
+ro.sf.lcd_density=213
+ro.opengles.version=131072
+debug.composition.type=dyn
+debug.hwc.fakevsync=1
+ro.hwui.text_cache_width=2048
+ro.adb.secure=0
+persist.sys.root_access=3
+wifi.interface=wlan0
+wifi.supplicant_scan_interval=15
+ro.qc.sdk.audio.fluencetype=none
+af.resampler.quality=255
